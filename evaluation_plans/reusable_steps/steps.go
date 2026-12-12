@@ -23,3 +23,8 @@ func VerifyPayload(payloadData any) (payload data.Payload, message string) {
 func NotImplemented(payloadData any) (result gemara.Result, message string, confidence gemara.ConfidenceLevel) {
 	return gemara.NeedsReview, "Not implemented", 0
 }
+
+// MyFirstCheck is a practice step. It does not test anything real.
+func MyFirstCheck(payloadData any) (result gemara.Result, message string, confidence gemara.ConfidenceLevel) {
+	return gemara.Passed, "My first check ran", 0
+}

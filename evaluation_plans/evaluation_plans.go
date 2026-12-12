@@ -15,7 +15,7 @@ var (
 MUST prevent any request using KMS keys not listed as trusted by
 the organization.
  */
-            reusable_steps.NotImplemented,
+            reusable_steps.MyFirstCheck,
         },
         "CCC.ObjStor.CN01.AR02": {
             /* When a request is made to read an object, the service
